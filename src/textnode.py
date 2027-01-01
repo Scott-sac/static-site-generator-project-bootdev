@@ -8,7 +8,7 @@ class TextType(Enum):
     IMAGES = "image"
 
 class TextNode():
-    def __init__(self, TEXT: str, TEXT_TYPE: TextType, URL: str):
+    def __init__(self, TEXT: str, TEXT_TYPE: TextType, URL: str | None = None):
         self.text = TEXT
         self.text_type = TEXT_TYPE
         self.url = URL
